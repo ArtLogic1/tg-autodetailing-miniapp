@@ -4,7 +4,7 @@ Telegram Mini App для записи на автомойку и детейли�
 
 ## Демо
 
-https://github.com/ArtLogic1/tg-autodetailing-miniapp/issues/1#issue-6802104644
+https://github.com/user-attachments/assets/8ff6cfd2-7303-47c0-be66-9bd23cdc615d
 
 ## Функционал
 
